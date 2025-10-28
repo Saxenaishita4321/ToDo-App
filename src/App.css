@@ -1,0 +1,12 @@
+
+input{
+    width: 100%;
+}
+
+.kr-row{
+    margin:10px 5px;
+}
+
+.kr-button{
+ min-height: 50px;
+}
